@@ -3,7 +3,7 @@ test('First Playwright tset',async ({page})=>
     {
         await page.goto("https://www.google.com/")
         console.log(await page.title());
-        await expect(page).toHaveTitle("Google")
+        await expect(page).toHaveTitle("Googl")
 
 
 }
